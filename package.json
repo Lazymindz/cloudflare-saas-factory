@@ -1,0 +1,52 @@
+{
+  "name": "cloudflare-saas-starter",
+  "version": "0.4.1",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "cf-saas": "bin/cf-saas.mjs"
+  },
+  "files": [
+    ".agents",
+    ".dev.vars.example",
+    "AGENTS.md",
+    "bin",
+    "bun.lock",
+    "docs",
+    "migrations",
+    "public",
+    "src",
+    "test",
+    "tsconfig.json",
+    "wrangler.jsonc"
+  ],
+  "scripts": {
+    "cf": "node node_modules/cf/bin/cf",
+    "launch": "node bin/cf-saas.mjs",
+    "dev": "wrangler dev",
+    "db:local": "wrangler d1 migrations apply DB --local",
+    "db:remote": "wrangler d1 migrations apply DB --remote",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "better-auth": "1.7.29",
+    "hono": "4.13.23",
+    "stripe": "23.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261201.1",
+    "@earendil-works/chord": "1.7.0",
+    "@earendil-works/pi-ai": "1.7.0",
+    "@earendil-works/pi-durable": "1.7.0",
+    "@types/bun": "^1.3.9",
+    "cf": "1.0.0-rc.7",
+    "jsonc-parser": "3.3.1",
+    "typescript": "^5.9.3",
+    "wrangler": "4.170.0"
+  },
+  "overrides": {
+    "ws": "8.23.1"
+  }
+}

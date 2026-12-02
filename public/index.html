@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Workspace</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="top-bar">
+      <a class="brand" href="/">Workspace</a>
+      <button class="quiet" id="sign-out" type="button" hidden>Sign out</button>
+    </header>
+    <main>
+      <p id="notice" role="status" aria-live="polite">Loading workspace…</p>
+      <section id="sign-in" class="panel narrow" aria-labelledby="sign-in-title" hidden>
+        <h1 id="sign-in-title">Sign in</h1>
+        <form id="email-form">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <button type="submit">Send sign-in code</button>
+        </form>
+        <form id="code-form" hidden>
+          <label for="code">Six-digit code</label>
+          <input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" required>
+          <button type="submit">Continue</button>
+          <button type="button" class="quiet" id="use-another-email">Use another email</button>
+        </form>
+      </section>
+      <section id="workspace" hidden>
+        <div class="intro">
+          <h1>Your workspace</h1>
+          <p id="account-email"></p>
+        </div>
+        <section id="factory" class="panel factory" aria-labelledby="factory-title" hidden>
+          <div class="factory-toolbar">
+            <div>
+              <h2 id="factory-title">Software Factory</h2>
+              <p>Describe an app idea or change. Review the agent’s checks and patch before it goes into your repository.</p>
+            </div>
+            <button id="factory-refresh" class="quiet" type="button">Refresh</button>
+          </div>
+          <div class="factory-grid">
+            <div>
+              <form id="factory-task-form">
+                <label for="factory-task-title">Title</label>
+                <input id="factory-task-title" name="title" maxlength="120" placeholder="Example: Build a personal reading list" required>
+                <label for="factory-brief">What should change?</label>
+                <textarea id="factory-brief" name="brief" rows="3" maxlength="6000" placeholder="Who is it for, and what should they be able to do?" required></textarea>
+                <label for="factory-acceptance">How will you know it works?</label>
+                <textarea id="factory-acceptance" name="acceptance" rows="2" maxlength="3000" required></textarea>
+                <button type="submit">Queue task</button>
+              </form>
+              <h3 class="factory-queue-title">Tasks</h3>
+              <p id="factory-empty">No tasks yet.</p>
+              <ul id="factory-tasks"></ul>
+              <button id="factory-more" class="quiet" type="button" hidden>Show older tasks</button>
+            </div>
+            <section id="factory-detail" class="factory-detail" aria-labelledby="factory-detail-title" hidden>
+              <div class="factory-toolbar">
+                <h3 id="factory-detail-title"></h3>
+                <span id="factory-state" class="factory-state" role="status"></span>
+              </div>
+              <p id="factory-detail-brief"></p>
+              <p class="factory-criteria"><strong>Acceptance criteria</strong><br><span id="factory-detail-acceptance"></span></p>
+              <div class="factory-attempt">
+                <label for="factory-attempt">Attempt</label>
+                <select id="factory-attempt"></select>
+              </div>
+              <p id="factory-summary"></p>
+              <p id="factory-feedback" hidden></p>
+              <details id="factory-checks" hidden>
+                <summary>Checks</summary>
+                <pre id="factory-check-output"></pre>
+              </details>
+              <details id="factory-patch" open hidden>
+                <summary>Patch</summary>
+                <pre id="factory-patch-output" tabindex="0"></pre>
+                <p id="factory-run-label" class="factory-run-label"></p>
+              </details>
+              <p id="factory-stage-command" class="factory-run-label" hidden></p>
+              <form id="factory-review" hidden>
+                <label for="factory-review-note">Review note</label>
+                <textarea id="factory-review-note" rows="2" maxlength="2000"></textarea>
+                <div class="factory-actions">
+                  <button name="decision" value="approved" type="submit">Approve patch</button>
+                  <button name="decision" value="changes_requested" class="quiet" type="submit">Request changes</button>
+                </div>
+              </form>
+              <button id="factory-retry" class="quiet" type="button" hidden>Queue another attempt</button>
+            </section>
+          </div>
+        </section>
+        <div class="panels">
+          <section class="panel" aria-labelledby="files-title">
+            <h2 id="files-title">Private files</h2>
+            <form id="file-form" class="file-form">
+              <label for="file">Upload a file <small>Up to 10 MiB</small></label>
+              <input id="file" name="file" type="file" required>
+              <button type="submit">Upload</button>
+            </form>
+            <ul id="file-list"></ul>
+            <button type="button" class="quiet" id="more-files" hidden>Show more files</button>
+          </section>
+          <section class="panel" aria-labelledby="billing-title">
+            <h2 id="billing-title">Billing</h2>
+            <p id="billing-status"></p>
+            <button type="button" id="checkout" hidden>Upgrade to Pro</button>
+            <button type="button" class="quiet" id="portal" hidden>Manage subscription</button>
+          </section>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

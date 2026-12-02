@@ -1,0 +1,13 @@
+APP_URL=http://localhost:8787
+BETTER_AUTH_SECRET=
+LOCAL_EMAIL_LOG=true
+
+# Optional. Use a Stripe sandbox.
+# STRIPE_SECRET_KEY=
+# STRIPE_PRICE_ID=
+# STRIPE_WEBHOOK_SECRET=
+
+# Optional. The launcher generates local settings with --factory-owner.
+# FACTORY_OWNER_EMAIL=
+# FACTORY_INSTANCE=
+# FACTORY_RUNNER_TOKEN=
