@@ -92,6 +92,11 @@ Test one complete flow before going live. Sign in, use the upgrade button, pay i
 - Use the entitlement check in `GET /api/pro` as the pattern for gating a paid feature. Stripe events update the D1 state, with `active` and `trialing` granting Pro. The browser's return from Checkout only prompts a status refresh.
 - Each one-time code expires after five minutes. Files are private to their owner and limited to 10 MiB per upload. Add project-specific storage quotas if you expect public sign-ups or significant upload volume.
 
+## Attributions
+
+- Tiffin inspired the `cf-saas` CLI, the pairing of reusable app templates with managed services, and the plan-and-apply deployment workflow. [Tiffin on GitHub](https://github.com/shiptiffin/tiffin)
+- IndyDevDan (`disler`) inspired the Tiny Software Factory approach. The agent works through queued tasks in the background and brings the changes back to the owner for review. [Tiny Software Factories talk](https://www.youtube.com/watch?v=1v7ldJiyH-Y)
+
 ## Source
 
 - [Better Auth email OTP](https://better-auth.com/docs/plugins/email-otp) and [its D1 integration](https://better-auth.com/docs/concepts/database#example-cloudflare-d1)
