@@ -1,6 +1,6 @@
 ---
 name: cloudflare-saas-launch
-description: Launch or redeploy an app built from this Cloudflare SaaS starter. Covers scaffolding, Cloudflare Registrar quotes and approved purchases, D1 and R2, sender and Worker setup, Stripe configuration, and live verification. Use for this starter and apps initialized from it.
+description: Launch or redeploy an app built from Cloudflare SaaS Factory. Covers scaffolding, Cloudflare Registrar quotes and approved purchases, D1 and R2, sender and Worker setup, Stripe configuration, and live verification. Use for this starter and apps initialized from it.
 ---
 
 # Launch a Cloudflare SaaS app

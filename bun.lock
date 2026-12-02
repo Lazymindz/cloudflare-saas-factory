@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "cloudflare-saas-starter",
+      "name": "cloudflare-saas-factory",
       "dependencies": {
         "better-auth": "1.7.29",
         "hono": "4.13.23",

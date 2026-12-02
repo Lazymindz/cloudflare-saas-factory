@@ -1,5 +1,5 @@
 {
-  "name": "cloudflare-saas-starter",
+  "name": "cloudflare-saas-factory",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
@@ -10,12 +10,12 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "saas-starter",
+      "database_name": "saas-factory",
       "database_id": "00000000-0000-0000-0000-000000000000"
     }
   ],
   "r2_buckets": [
-    { "binding": "FILES", "bucket_name": "saas-starter-files" }
+    { "binding": "FILES", "bucket_name": "saas-factory-files" }
   ],
   "vars": {
     "APP_URL": "http://localhost:8787"

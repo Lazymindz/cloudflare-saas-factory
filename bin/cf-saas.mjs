@@ -13,7 +13,7 @@ const template = [
   ".agents", ".dev.vars.example", "AGENTS.md", "README.md", "bin", "bun.lock", "docs",
   "migrations", "package.json", "public", "src", "test", "tsconfig.json", "wrangler.jsonc",
 ];
-const help = `Cloudflare SaaS starter
+const help = `Cloudflare SaaS Factory
 
   cf-saas init <directory> --name <name> --domain <hostname> [--email-from <sender>] [--factory-owner <email>]
   cf-saas check

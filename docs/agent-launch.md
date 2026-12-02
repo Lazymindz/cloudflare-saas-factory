@@ -60,4 +60,4 @@ After a partial apply, run a new plan with the same manifest. It will find resou
 
 ## Distribute the starter
 
-Run `npm pack` in the starter folder to produce a tarball. The package includes the CLI, the app source and migrations, tests, and the project skill. Install the CLI from a tarball with `npm install --global ./cloudflare-saas-starter-0.4.1.tgz`, or invoke it directly from the repo. Use the installed CLI to initialize an app, then run `bun install --frozen-lockfile` in the generated directory before using remote commands. The package is private and intended for local or internal use.
+Run `npm pack` in the starter folder to produce a tarball. The package includes the CLI, the app source and migrations, tests, and the project skill. Install the CLI from a tarball with `npm install --global ./cloudflare-saas-factory-0.4.2.tgz`, or invoke it directly from the repo. Use the installed CLI to initialize an app, then run `bun install --frozen-lockfile` in the generated directory before using remote commands. The package is private and intended for local or internal use.
